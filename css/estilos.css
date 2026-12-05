@@ -33,7 +33,12 @@ footer {
 
 }
 
+.card { margin: 10px;}
 
+
+.redes { width: 80px;
+  height: 80px;
+}
 
 nav{
     background-color: #C86D33;
