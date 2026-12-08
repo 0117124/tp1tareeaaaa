@@ -1,4 +1,4 @@
-alert("bienvenidos a la receta de la mejor comida del mundo");
+alert("Bienvenidos a la receta más deliciosa de la historia!! La receta de las milanesas con puré de papas, disfrutenla y no olviden dejar su comentario");
 
 const estilosOriginales = new Map();
 
